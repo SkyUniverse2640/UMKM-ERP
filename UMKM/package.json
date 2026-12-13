@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "^8.5.2",
-    "@capacitor/cli": "^8.5.2",
+    "@capacitor/cli": "^8.7.1",
     "@capacitor/ios": "^8.5.2",
     "@tailwindcss/vite": "^4.0.0",
     "@types/bun": "latest",
